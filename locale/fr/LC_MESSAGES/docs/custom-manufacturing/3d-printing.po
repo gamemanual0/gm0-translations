@@ -8,16 +8,16 @@
 # Nathalie bambelle kambanck, 2025
 # Donnovon M, 2025
 # Manuela Christy Nzali Wakem, 2025
-# Lyna Alem, 2025
+# Lyna Alem, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-13 21:07+0000\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
 "PO-Revision-Date: 2022-08-16 05:18+0000\n"
-"Last-Translator: Lyna Alem, 2025\n"
+"Last-Translator: Lyna Alem, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -334,6 +334,23 @@ msgstr ""
 msgid "Less Common Filaments"
 msgstr "Filaments moins courants"
 
+#: ../../gm0/source/docs/custom-manufacturing/3d-printing.rst:65
+msgid ""
+"These filaments are less used than those listed above, but can still find "
+"plenty of use cases on an FTC robot. These usually are used due to specific "
+"material properties such as flexibility or durability. These often come, "
+"however, with substantial obstacles for printing that prevent some printers "
+"from printing them out of the box, along with sometimes being significantly "
+"more expensive."
+msgstr ""
+"Ces filaments sont moins courants que ceux mentionnés ci-dessus, mais "
+"peuvent néanmoins trouver de nombreuses applications sur un robot FTC. On "
+"les utilise généralement en raison de propriétés spécifiques du matériau, "
+"telles que la souplesse ou la résistance. Ils présentent toutefois souvent "
+"des difficultés d'impression importantes qui empêchent certaines imprimantes"
+" de les imprimer « tels quels », sans compter qu'ils sont parfois nettement "
+"plus chers."
+
 #: ../../gm0/source/docs/custom-manufacturing/3d-printing.rst:68
 msgid "ABS (Acrylonitrile Butadiene Styrene)"
 msgstr "ABS (Acrylonitrile Butadiène Styrène)"
@@ -520,6 +537,26 @@ msgstr "Boîtier recommandé"
 #: ../../gm0/source/docs/custom-manufacturing/3d-printing.rst:107
 msgid "Carbon Fiber-filled"
 msgstr "Rempli de fibre de carbone"
+
+#: ../../gm0/source/docs/custom-manufacturing/3d-printing.rst:109
+msgid ""
+"Many filaments are also sold with the addition of small chunks of carbon "
+"fiber mixed into the filament itself. While often thought of as an extreme "
+"strength improvement, these filaments are instead meant to be stiffer and "
+"help to improve the printability of filaments like nylon. Carbon fiber-"
+"filled filaments generally require higher temperatures, and a hardened steel"
+" nozzle, but if you can print the pure variants of those filaments, you "
+"should be able to print their carbon fiber-filled counterparts."
+msgstr ""
+"De nombreux filaments sont également commercialisés avec de petits morceaux "
+"de fibre de carbone incorporés directement dans le filament lui-même. Bien "
+"qu’on les considère souvent comme un moyen d’améliorer considérablement la "
+"résistance, ces filaments sont en réalité destinés à offrir une plus grande "
+"rigidité et à faciliter l’impression de matériaux tels que le nylon. Les "
+"filaments chargés en fibre de carbone nécessitent généralement des "
+"températures plus élevées et une buse en acier trempé, mais si vous êtes "
+"capable d’imprimer les variantes pures de ces filaments, vous devriez "
+"pouvoir imprimer leurs équivalents chargés en fibre de carbone."
 
 #: ../../gm0/source/docs/custom-manufacturing/3d-printing.rst:113
 msgid "Polycarbonate (PC)"

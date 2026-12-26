@@ -8,16 +8,16 @@
 # Aaraf Chy, 2025
 # Dusto867@gmail.com, 2025
 # Justine, 2025
-# Lyna Alem, 2025
+# Lyna Alem, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-13 21:07+0000\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
 "PO-Revision-Date: 2022-08-16 05:18+0000\n"
-"Last-Translator: Lyna Alem, 2025\n"
+"Last-Translator: Lyna Alem, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -107,6 +107,27 @@ msgstr ""
 "</docs/software/concepts/odometry>` joue un rôle majeur dans l'odométrie ; "
 "cependant, pour produire des résultats précis, il est nécessaire de "
 "concevoir un matériel fiable et précis."
+
+#: ../../gm0/source/docs/common-mechanisms/dead-wheels.rst:21
+msgid ""
+"The simplest form of odometry is drive encoder localization. This is the use"
+" of encoders measuring the rotation of motors that power the drive train. "
+"One is able to read the encoder data and feed it through the kinematic "
+"equation for that specific drive train to derive the body's velocity. Drive "
+"encoder localization is generally quite simple and easy to set up as almost "
+"all of the FTC legal motors have built-in encoders. Getting drive encoder "
+"localization set up is simply a matter of plugging in wires, no additional "
+"hardware needed."
+msgstr ""
+"La forme d’odométrie la plus simple est la localisation par encodeurs de "
+"propulsion ou drive encoder localization. Elle consiste à utiliser les "
+"encodeurs pour mesurer la rotation des moteurs qui entraînent le drivetrain "
+"(châssis moteur). On peut ainsi lire les données d’encodeurs et les injecter"
+" dans l’équation cinématique propre à ce type de drivetrain afin d’en "
+"déduire la vitesse du robot. Ce système est généralement assez simple et "
+"rapide à mettre en place, car la quasi-totalité des moteurs légaux en FTC "
+"intègrent déjà des encodeurs. Son installation se résume souvent à brancher "
+"des câbles, sans matériel supplémentaire."
 
 #: ../../gm0/source/docs/common-mechanisms/dead-wheels.rst:23
 msgid ""
@@ -249,6 +270,23 @@ msgstr "L'ajustement du cap est très important"
 #: ../../gm0/source/docs/common-mechanisms/dead-wheels.rst:66
 msgid "Encoders"
 msgstr "Encodeurs"
+
+#: ../../gm0/source/docs/common-mechanisms/dead-wheels.rst:68
+msgid ""
+"A lot of the localization done in software relies on readings from encoders."
+" :ref:`encoders` are sensors that track \"counts\" or \"ticks,\" which are "
+"values that represent a certain amount of a rotation. Different encoders "
+"might have a different number of counts per revolution (CPR), which is also "
+"sometimes called ticks per revolution. The greater the number of counts, the"
+" more precise the data."
+msgstr ""
+"Une grande partie de la localisation effectuée dans les logiciels repose sur"
+" les données fournies par des encodeurs. :ref:`encoders` sont des capteurs "
+"qui enregistrent des « impulsions » ou des « ticks », c'est-à-dire des "
+"valeurs représentant une certaine partie d'une rotation. Le nombre "
+"d’impulsions par tour (CPR), parfois appelé « ticks par tour », peut varier "
+"d’un encodeur à l’autre. Plus ce nombre est élevé, plus les données sont "
+"précises."
 
 #: ../../gm0/source/docs/common-mechanisms/dead-wheels.rst:70
 msgid ""

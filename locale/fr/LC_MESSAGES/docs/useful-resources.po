@@ -6,16 +6,16 @@
 # Translators:
 # Dusto867@gmail.com, 2025
 # Justine, 2025
-# Lyna Alem, 2025
+# Lyna Alem, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 20:37+0000\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
 "PO-Revision-Date: 2022-08-16 05:18+0000\n"
-"Last-Translator: Lyna Alem, 2025\n"
+"Last-Translator: Lyna Alem, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -260,6 +260,16 @@ msgid ""
 msgstr ""
 "`Compte éducatif Onshape <https://www.onshape.com/en/education/>`_ --- La "
 "page de création de compte éducation d'Onshape."
+
+#: ../../gm0/source/docs/useful-resources.rst:64
+msgid ""
+"`SolidWorks Sponsorship <https://go.3ds.com/SOLIDWORKS-sponsorship>`_ --- A "
+"link to the application form for free Solidworks licenses for robotics "
+"teams."
+msgstr ""
+"` <https://go.3ds.com/SOLIDWORKS-sponsorship> sur le parrainage SolidWorks "
+"`_ --- Lien vers le formulaire de demande de licences SolidWorks gratuites "
+"pour les équipes de robotique."
 
 #: ../../gm0/source/docs/useful-resources.rst:67
 msgid "Part Libraries"
@@ -550,6 +560,17 @@ msgstr ""
 "`Comment fonctionnent les engrenages <https://ciechanow.ski/gears/>`_ --- Un"
 " guide visuel interactif sur le fonctionnement des engrenages."
 
+#: ../../gm0/source/docs/useful-resources.rst:127
+msgid ""
+"`KHK Introduction to Gears "
+"<https://web.archive.org/web/20241225084147/https://www.khkgears.co.jp/kr/gear_technology/pdf/gear_guide_060817.pdf>`_"
+" --- A handbook covering fundamentals about the mechanics of gears."
+msgstr ""
+"`KHK Introduction aux engrenages "
+"<https://web.archive.org/web/20241225084147/https://www.khkgears.co.jp/kr/gear_technology/pdf/gear_guide_060817.pdf>`_"
+" --- Un manuel présentant les principes fondamentaux de la mécanique des "
+"engrenages."
+
 #: ../../gm0/source/docs/useful-resources.rst:130
 msgid "Calculators"
 msgstr "Calculatrices"
@@ -718,6 +739,18 @@ msgstr ""
 #: ../../gm0/source/docs/useful-resources.rst:162
 msgid "Libraries"
 msgstr "Bibliothèques"
+
+#: ../../gm0/source/docs/useful-resources.rst:164
+msgid ""
+"`Easy Open CV <https://github.com/OpenFTC/EasyOpenCV>`_ --- A "
+"straightforward way to use OpenCV on an FTC robot. With this library, you "
+"can go from a stock SDK to running a sample OpenCV OpMode, with either an "
+"internal or external camera, in just a few minutes!"
+msgstr ""
+"`Easy OpenCV <https://github.com/OpenFTC/EasyOpenCV>`_ --- Une méthode "
+"simple pour utiliser OpenCV sur un robot FTC. Grâce à cette bibliothèque, "
+"vous pouvez passer d'un SDK standard à l'exécution d'un exemple d'OpMode "
+"OpenCV, avec une caméra interne ou externe, en quelques minutes seulement !"
 
 #: ../../gm0/source/docs/useful-resources.rst:166
 msgid ""

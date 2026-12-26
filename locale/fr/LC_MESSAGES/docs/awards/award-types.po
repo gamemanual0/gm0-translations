@@ -4,19 +4,20 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Lyna Alem, 2025
 # Justine, 2025
-# Lyna Alem, 2026
 # Dusto867@gmail.com, 2026
+# Lyna Alem, 2026
+# Lyna Alem, 2026
+# W Qwinn, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-13 21:07+0000\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
 "PO-Revision-Date: 2022-09-07 05:37+0000\n"
-"Last-Translator: Dusto867@gmail.com, 2026\n"
+"Last-Translator: W Qwinn, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -49,9 +50,76 @@ msgstr "Hiérarchie des prix"
 msgid "These are:"
 msgstr "Il s'agit de"
 
+#: ../../gm0/source/docs/awards/award-types.rst:17
+msgid ""
+"**The Inspire Award** recognizes teams who excel in MCI, TA, and Think award"
+" accomplishments. This team is an all-around inspiration for others."
+msgstr ""
+"**Le prix Inspire** récompense les équipes qui excellent dans les domaines "
+"de l'ICM, de l'AT et de la récompense Think. Cette équipe est une source "
+"d'inspiration pour les autres."
+
+#: ../../gm0/source/docs/awards/award-types.rst:21
+msgid ""
+"**Judges' Choice Award** recognizes a team whose unique efforts, "
+"performance, or dynamics merit recognition, but does not fit into any of the"
+" other award categories."
+msgstr ""
+"Le **Prix des juges** récompense une équipe dont les efforts, les "
+"performances ou la dynamique exceptionnels méritent d'être salués, mais qui "
+"ne correspond à aucune des autres catégories de prix."
+
 #: ../../gm0/source/docs/awards/award-types.rst:25
 msgid "Inspire Award"
 msgstr "Prix Inspiration"
+
+#: ../../gm0/source/docs/awards/award-types.rst:28
+#: ../../gm0/source/docs/awards/award-types.rst:69
+#: ../../gm0/source/docs/awards/award-types.rst:113
+#: ../../gm0/source/docs/awards/award-types.rst:162
+#: ../../gm0/source/docs/awards/award-types.rst:209
+#: ../../gm0/source/docs/awards/award-types.rst:273
+#: ../../gm0/source/docs/awards/award-types.rst:362
+#: ../../gm0/source/docs/awards/award-types.rst:399
+#: ../../gm0/source/docs/awards/award-types.rst:442
+#: ../../gm0/source/docs/awards/award-types.rst:474
+msgid "Official |cm| Description"
+msgstr "Description officielle |cm|"
+
+#: ../../gm0/source/docs/awards/award-types.rst:30
+#: ../../gm0/source/docs/awards/award-types.rst:71
+#: ../../gm0/source/docs/awards/award-types.rst:115
+#: ../../gm0/source/docs/awards/award-types.rst:164
+#: ../../gm0/source/docs/awards/award-types.rst:211
+#: ../../gm0/source/docs/awards/award-types.rst:275
+#: ../../gm0/source/docs/awards/award-types.rst:363
+#: ../../gm0/source/docs/awards/award-types.rst:401
+#: ../../gm0/source/docs/awards/award-types.rst:444
+#: ../../gm0/source/docs/awards/award-types.rst:476
+msgid "Term"
+msgstr "Terme"
+
+#: ../../gm0/source/docs/awards/award-types.rst:33
+msgid ""
+"The team that receives this award is a strong ambassador for FIRST programs "
+"and a role model FIRST team. This team is a top contender for many other "
+"judged awards and is a gracious competitor. The Inspire Award winner is an "
+"inspiration to other teams, acting with Gracious Professionalism\\ |reg| "
+"both on and off the playing FIELD. This team shares their experiences, "
+"enthusiasm, and knowledge with other teams, sponsors, their community, and "
+"the JUDGES. Working as a unit, this team will have shown success in "
+"performing the task of designing and building a ROBOT."
+msgstr ""
+"L'équipe qui reçoit ce prix est une ambassadrice de premier plan des "
+"programmes FIRST et un modèle à suivre. Cette équipe figure parmi les "
+"principales prétendantes à de nombreux autres prix décernés par le jury et "
+"fait preuve d'un esprit de compétition exemplaire. La lauréate du prix "
+"Inspiration est une source d'inspiration pour les autres équipes, incarnant "
+"le professionnalisme coopératif |reg| tant sur le terrain qu'en dehors. "
+"Cette équipe partage ses expériences, son enthousiasme et ses connaissances "
+"avec les autres équipes, les sponsors, sa communauté et les juges. "
+"Travaillant comme un tout, cette équipe aura réussi à mener à bien la tâche "
+"consistant à concevoir et à construire un robot."
 
 #: ../../gm0/source/docs/awards/award-types.rst:66
 msgid "Think Award"

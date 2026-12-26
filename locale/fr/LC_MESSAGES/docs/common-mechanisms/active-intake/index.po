@@ -6,16 +6,16 @@
 # Translators:
 # Justine, 2025
 # Manuela Christy Nzali Wakem, 2025
-# Lyna Alem, 2025
+# Lyna Alem, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-13 21:07+0000\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
 "PO-Revision-Date: 2022-08-16 05:18+0000\n"
-"Last-Translator: Lyna Alem, 2025\n"
+"Last-Translator: Lyna Alem, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -57,6 +57,22 @@ msgstr ""
 "Un système de ramassage se distingue d'une pince, car il ne saisit pas les "
 "éléments de jeu individuels en utilisant un mouvement de pincement, mais les"
 " aspire plutôt à l'aide de divers moyens tels que des roues, des tubes, etc."
+
+#: ../../gm0/source/docs/common-mechanisms/active-intake/index.rst:13
+msgid ""
+"There are multiple parts of an effective intake: intake geometry, intake "
+"type and material, and speed. However, a common rule of thumb is the faster "
+"the intake, often the more effective it is. For example, near the end of "
+"Rover Ruckus, many of the top performing teams used a 3.7:1 (1600 RPM) motor"
+" or a 5.2:1 (1000 RPM) motor on their intake."
+msgstr ""
+"L'efficacité d'un système de ramassage dépend de plusieurs facteurs : la "
+"géométrie du ramasseur, le type et le matériau de celui-ci, ainsi que sa "
+"vitesse. Cependant, en règle générale, plus la vitesse de ramassage est "
+"élevée, plus le système est efficace. Par exemple, vers la fin du Rover "
+"Ruckus, bon nombre des équipes les plus performantes utilisaient un moteur "
+"de 3.7:1 (1600 tr/min) ou de 5.2:1 (1000 tr/min) sur leur système de "
+"ramassage."
 
 #: ../../gm0/source/docs/common-mechanisms/active-intake/index.rst:15
 msgid ""
