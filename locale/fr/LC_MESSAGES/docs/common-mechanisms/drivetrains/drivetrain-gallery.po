@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 10:53+0000\n"
+"POT-Creation-Date: 2026-12-27 11:01+0000\n"
 "PO-Revision-Date: 2022-08-16 05:18+0000\n"
 "Last-Translator: Lyna Alem, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
@@ -25,3 +25,118 @@ msgstr ""
 #: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:4
 msgid "Sample Drivetrains"
 msgstr "Exemples de châssis"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:6
+msgid ""
+"In this section, we compile several sample drivetrains which you can use as "
+"a starting point for your own designs. You should also check the "
+":doc:`gallery of robot designs </docs/appendix/gallery>` in the Appendix."
+msgstr ""
+"Dans cette section, nous avons rassemblé plusieurs exemples de systèmes de "
+"ramassage que vous pouvez utiliser comme point de départ pour vos propres "
+"conceptions. Nous vous invitons également à consulter la :doc:`gallery of "
+"robot designs </docs/appendix/gallery>` en annexe."
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:10
+msgid ""
+"`goBILDA BeeLine Chassis <https://www.gobilda.com/beeline-chassis-kit/>`_"
+msgstr ""
+"`Châssis goBILDA BeeLine <https://www.gobilda.com/beeline-chassis-kit/>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:11
+msgid ""
+"Basic 6 wheel drive chassis by goBILDA. Simple and easy to build chassis, "
+"providing an excellent starting point for robots built from goBILDA parts."
+msgstr ""
+"Châssis de base à 6 roues motrices de goBILDA. Châssis simple et facile à "
+"monter, constituant un excellent point de départ pour la construction de "
+"robots à partir de pièces goBILDA."
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:13
+msgid ""
+"`Strafer chassis with Dead Wheels "
+"<https://drive.google.com/file/d/1R85u8nGGmBu5_6jIztOH3-5_W4XK08Mb/view?usp=drive_open>`_"
+msgstr ""
+"`Châssis Strafer avec roues mortes "
+"<https://drive.google.com/file/d/1R85u8nGGmBu5_6jIztOH3-5_W4XK08Mb/view?usp=drive_open>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:15
+msgid ""
+"`REV Robotics 6 wheel drivetrain <https://docs.revrobotics.com/duo-"
+"build/channel-drivetrain-build-guide>`_"
+msgstr ""
+"`Châssis à 6 roues REV Robotics <https://docs.revrobotics.com/duo-"
+"build/channel-drivetrain-build-guide>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:17
+msgid ""
+"`AndyMark Tile Runner chassis <https://andymark.com/products/configurable-"
+"tilerunner-chassis-options>`_"
+msgstr ""
+"`Châssis AndyMark Tile Runner <https://andymark.com/products/configurable-"
+"tilerunner-chassis-options>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:18
+msgid ""
+"A universal chassis kit sold by AndyMark. It is available in several "
+"modifications: 6 wheel, mecanum, tank tread. It is expensive, but using "
+"provided 3d models as inspiration for your own drivetrain is free."
+msgstr ""
+"Un kit de châssis universel commercialisé par AndyMark. Il est disponible en"
+" plusieurs versions : 6 roues, Mecanum, chenilles de char. Il est cher, mais"
+" vous pouvez vous inspirer gratuitement des modèles 3D fournis pour "
+"concevoir votre propre système de transmission."
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:19
+msgid ""
+"`Wizards.exe 6 wheel drive chassis "
+"<https://drive.google.com/file/d/1iu2UUNlqoQ6bS1vnoRPtUI0Uv3lLjNec/view?usp=drive_open>`_"
+msgstr ""
+"`Wizards.exe Châssis à 6 roues motrices "
+"<https://drive.google.com/file/d/1iu2UUNlqoQ6bS1vnoRPtUI0Uv3lLjNec/view?usp=drive_open>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:20
+msgid ""
+"Another design by FTC 9794 Wizards.exe. Combines custom side panels with "
+"Actobotics parts (gears, chain sprockets)."
+msgstr ""
+"Une autre création de FTC 9794 Wizards.exe. Elle associe des panneaux "
+"latéraux personnalisés à des pièces Actobotics (engrenages, pignons de "
+"chaîne)."
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:21
+msgid ""
+"`Custom drivetrain by FTC 14875 LightSpeed "
+"<https://drive.google.com/file/d/1iu2UUNlqoQ6bS1vnoRPtUI0Uv3lLjNec/view?usp=drive_open>`_"
+msgstr ""
+"`Transmission sur mesure FTC 14875 LightSpeed "
+"<https://drive.google.com/file/d/1iu2UUNlqoQ6bS1vnoRPtUI0Uv3lLjNec/view?usp=drive_open>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:22
+msgid ""
+"This design uses goBILDA mecanum wheels, motors, and some channels combined "
+"with custom side plates."
+msgstr ""
+"Cette conception utilise des roues Mecanum goBILDA, des moteurs et quelques "
+"profilés, associés à des plaques latérales sur mesure."
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:25
+msgid ""
+"`NX VANTAGE-H "
+"<https://cad.onshape.com/documents/3d22333d5ba0abcc62edb57e/w/fa027f644666441544a378c6/e/693039a92658a00632996b28>`_"
+msgstr ""
+"`NX VANTAGE-H "
+"<https://cad.onshape.com/documents/3d22333d5ba0abcc62edb57e/w/fa027f644666441544a378c6/e/693039a92658a00632996b28>`_"
+
+#: ../../gm0/source/docs/common-mechanisms/drivetrains/drivetrain-gallery.rst:24
+msgid ""
+"Another custom drivetrain using goBILDA mecanum wheels, by redditor "
+"/u/nateless. Note that this design can be viewed but not downloaded---this "
+"is intentional; see his `original reddit post "
+"<https://www.reddit.com/r/FTC/comments/c8vlsj/cad_for_nx_vantageh_is_going_public/>`_."
+msgstr ""
+"Encore un système de transmission personnalisé utilisant des roues Mecanum "
+"goBILDA, réalisé par l'utilisateur Reddit /u/nateless. Notez que ce projet "
+"peut être consulté mais ne peut pas être téléchargé — c'est volontaire ; "
+"consultez son `message Reddit d'origine "
+"<https://www.reddit.com/r/FTC/comments/c8vlsj/cad_for_nx_vantageh_is_going_public/>`_."

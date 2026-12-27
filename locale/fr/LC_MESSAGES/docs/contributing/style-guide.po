@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game Manual 0 0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 10:53+0000\n"
+"POT-Creation-Date: 2026-12-27 11:01+0000\n"
 "PO-Revision-Date: 2022-08-16 05:18+0000\n"
 "Last-Translator: Lyna Alem, 2026\n"
 "Language-Team: French (Canada) (https://app.transifex.com/gamemanual0/teams/148648/fr_CA/)\n"
@@ -20,3 +20,276 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:4
+msgid "Style Guide"
+msgstr "Guide de style"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:6
+msgid "Don't deal in absolutes."
+msgstr "Ne vous fiez pas aux absolus."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:8
+msgid "Only a Sith deals in absolutes"
+msgstr "Seul un Sith raisonne en termes absolus"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:9
+msgid "Use pros/cons lists to compare options"
+msgstr ""
+"Utilisez des listes d'avantages et d'inconvénients pour comparer les "
+"différentes options"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:10
+msgid "Explain **WHY** something is good or bad"
+msgstr "Expliquez **POURQUOI** quelque chose est bien ou mal"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:12
+msgid ""
+"For example, we all know Tetrix V2 Motors are bad. But don't just say "
+"they're bad, say: \"Tetrix V2 motors are underpowered and often burn in a "
+"few seconds under stall, which is why they are not generally recommended. "
+"They also do not have built in encoders. We would highly recommend "
+"purchasing RS-550/RS-555 class motors being sold by goBILDA, REV, and "
+"AndyMark instead.\""
+msgstr ""
+"Par exemple, nous savons tous que les moteurs Tetrix V2 ne sont pas "
+"performants. Mais ne vous contentez pas de dire qu’ils ne sont pas "
+"performants, précisez plutôt : « Les moteurs Tetrix V2 manquent de puissance"
+" et brûlent souvent en quelques secondes en cas de décrochage, c’est "
+"pourquoi ils ne sont généralement pas recommandés. Ils ne disposent pas non "
+"plus d’encodeurs intégrés. Nous vous recommandons vivement d’acheter à la "
+"place des moteurs de type RS-550/RS-555 vendus par goBILDA, REV et AndyMark."
+" »"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:13
+msgid ""
+"Similarly, we know the goBILDA motors are generally good. But *explain* why "
+"they are good, e.g. \"goBILDA Yellow Jacket Planetary motors are generally "
+"recommended if you need a 6mm D/8mm REX output shaft motor, and especially "
+"if you use goBILDA as your primary build system. These motors have a robust "
+"gearbox that generally can handle a decent amount of shock load (but they "
+"still must be supported in high torque situations) and conveniently face "
+"mount into goBILDA parts. Additionally, goBILDA motors do not require the "
+"use of a level shifter to use its encoders with the REV control system for "
+"flexibility. Please note that you will need to adapt the bullet connectors "
+"to the REV control system power cables, and the goBILDA motor power cables "
+"are not removable, unlike the REV Robotics motors.\""
+msgstr ""
+"De même, nous savons que les moteurs goBILDA sont généralement de bonne "
+"qualité. Mais *expliquez* pourquoi ils sont performants, par exemple : « Les"
+" moteurs planétaires goBILDA Yellow Jacket sont généralement recommandés si "
+"vous avez besoin d’un moteur avec un arbre de sortie REX de 6 mm de diamètre"
+" et 8 mm de rayon, et en particulier si vous utilisez goBILDA comme système "
+"de construction principal. Ces moteurs sont équipés d’un réducteur robuste "
+"capable de supporter une charge de choc raisonnable (mais ils doivent tout "
+"de même être renforcés dans les situations de couple élevé) et s’intègrent "
+"facilement par montage frontal aux pièces goBILDA. De plus, les moteurs "
+"goBILDA ne nécessitent pas l’utilisation d’un convertisseur de niveau pour "
+"utiliser leurs codeurs avec le système de contrôle REV, ce qui offre une "
+"plus grande flexibilité. Veuillez noter que vous devrez adapter les "
+"connecteurs « bullet » aux câbles d’alimentation du système de contrôle REV,"
+" et que les câbles d’alimentation des moteurs goBILDA ne sont pas amovibles,"
+" contrairement à ceux des moteurs REV Robotics. »"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:14
+msgid ""
+"Still emphasize that teams are free to explore and innovate, but help set "
+"realistic expectations (see the following point)"
+msgstr ""
+"Continuez à insister sur le fait que les équipes sont libres d'explorer et "
+"d'innover, mais aidez-les à définir des attentes réalistes (voir le point "
+"suivant)"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:16
+msgid "|gm0| is a guide **from a competitive standpoint**."
+msgstr "|gm0| est un guide **d'un point de vue compétitif**."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:18
+msgid ""
+"Try to leave out stuff that doesn't work well and is unpopular; if it is "
+"popular it is worth explaining the disadvantages (see H-drive vs ball drive;"
+" explaining H-drive, as a relatively popular and simple drivetrain makes "
+"sense, but ball drive, a drivetrain that barely exists and is ridiculously "
+"complicated makes no sense to bring up)"
+msgstr ""
+"Essaie d'écarter les éléments qui ne fonctionnent pas bien et qui sont peu "
+"appréciés ; si un système est populaire, il vaut la peine d'en expliquer les"
+" inconvénients (voir « H-drive » vs « ball drive » ; il est logique "
+"d'expliquer la transmission H, car c'est un système relativement populaire "
+"et simple, mais il n'y a aucune raison d'évoquer la transmission à billes, "
+"un système qui n'existe pratiquement pas et qui est ridiculement compliqué)"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:19
+msgid ""
+"Try to leave opinions out as much as possible. Do not speak authoritatively "
+"on stuff you do not have first-hand experience with whenever possible"
+msgstr ""
+"Essayez autant que possible de ne pas donner votre avis. Dans la mesure du "
+"possible, ne vous exprimez pas avec autorité sur des sujets dont vous n'avez"
+" pas une expérience directe."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:20
+msgid "**Keep in mind that FTC design trends are temporary and transient**"
+msgstr ""
+"**N'oubliez pas que les tendances en matière de design de FTC sont "
+"temporaires et éphémères**"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:22
+msgid ""
+"Just because something is popular one season doesn't mean it's the end all "
+"be all. There was a time when 6-wheel drives and coaxial swerve drives were "
+"all the rage, but that doesn't mean that we should recommend them in |gm0|. "
+"Try your best to think about why something is popular, and what benefits in "
+"design, function, and execution they actually bring to the table."
+msgstr ""
+"Ce n’est pas parce qu’une solution est populaire pendant une saison qu’elle "
+"représente l’ultime vérité. Il fut un temps où les transmissions à 6 roues "
+"et les transmissions swerve coaxiales faisaient fureur, mais cela ne veut "
+"pas dire pour autant qu’on devrait les recommander dans |gm0|. Fais de ton "
+"mieux pour réfléchir à la raison pour laquelle quelque chose est populaire, "
+"ainsi qu’aux avantages réels qu’il apporte en matière de conception, de "
+"fonctionnement et d’exécution."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:24
+msgid ""
+"Consider that not all teams have the resources to purchase the most optimal "
+"parts for their design."
+msgstr ""
+"Il faut garder à l'esprit que toutes les équipes ne disposent pas des "
+"ressources nécessaires pour acheter les pièces les mieux adaptées à leur "
+"projet."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:26
+msgid ""
+"This means that we should give recommendations on how to mitigate issues "
+"with poor quality parts."
+msgstr ""
+"Cela signifie que nous devrions formuler des recommandations sur la manière "
+"d'atténuer les problèmes liés à des pièces de mauvaise qualité."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:28
+msgid ""
+"For example: TETRIX structure has a bad reputation for bending at times, at "
+"least compared to other build systems compared to REV, goBILDA and "
+"Actobotics. Therefore, we recommend adding extra support when building in "
+"TETRIX compared to other systems (this means including extra crossbars and "
+"adding standoffs inside channel to increase rigidity)."
+msgstr ""
+"Par exemple : la structure TETRIX a parfois la mauvaise réputation de se "
+"déformer, du moins par rapport à d'autres systèmes de construction tels que "
+"REV, goBILDA et Actobotics. C'est pourquoi nous recommandons d'ajouter des "
+"renforts supplémentaires lors de la construction avec TETRIX par rapport aux"
+" autres systèmes (c'est-à-dire d'inclure des traverses supplémentaires et "
+"d'ajouter des entretoises à l'intérieur des profilés pour augmenter la "
+"rigidité)."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:30
+msgid "Include pictures/videos whenever possible."
+msgstr "Ajoutez des photos ou des vidéos dès que possible."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:32
+msgid "Adding examples of mechanisms really helps with knowledge transfer."
+msgstr ""
+"Le fait d'ajouter des exemples de mécanismes facilite grandement le "
+"transfert de connaissances."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:34
+msgid ""
+"Credit the teams: Caption Format is: [Team Number] [Team Name], (Relevant "
+"Accomplishment), [Season], (description)"
+msgstr ""
+"Mentionnez les équipes : le format de la légende est le suivant : [Numéro de"
+" l'équipe] [Nom de l'équipe], (réalisation pertinente), [Saison], "
+"(description)"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:36
+msgid "[]s mean all the time, ()s means when relevant"
+msgstr ""
+"Les [] indiquent « tout le temps », les () indiquent « le cas échéant »"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:37
+msgid ""
+"If you have multiple pictures by the same part from the same team only "
+"credit them on the last one to avoid repetition."
+msgstr ""
+"Si vous disposez de plusieurs photos d'une même pièce prises par la même "
+"équipe, ne mentionnez les crédits que sur la dernière afin d'éviter les "
+"répétitions."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:38
+msgid "Examples"
+msgstr "Exemples"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:40
+msgid ""
+"11115 Gluten Free, Finalist Alliance Captain (Detroit), Relic Recovery, "
+"springloaded"
+msgstr ""
+"11115 Gluten Free, capitaine de l’alliance finaliste (Détroit), Relic "
+"Recovery, ramasseur à ressorts"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:41
+msgid "8417 'Lectric Legends, Rover Ruckus, TPU intake flaps"
+msgstr "8417 « Lectric Legends », Rover Ruckus, volets d'admission en TPU"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:42
+msgid "7236 Recharged Green, Rover Ruckus, Misumi SAR3"
+msgstr "7236 Vert Recharged, Rover Ruckus, Misumi SAR3"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:44
+msgid "Adhere to brand standards when possible."
+msgstr "Respectez les normes de la marque dans la mesure du possible."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:46
+msgid ""
+"Abide by *FIRST*\\ |reg| Trademark guidelines, available `here "
+"<https://www.firstinspires.org/sites/default/files/uploads/resource_library/UseofUSFIRSTandLEGOGroupTrademarksandCopyrightedMaterials.pdf>`_"
+msgstr ""
+"Respectez les directives relatives aux marques déposées de *FIRST*\\ |reg|, "
+"disponibles `ici : "
+"<https://www.firstinspires.org/sites/default/files/uploads/resource_library/UseofUSFIRSTandLEGOGroupTrademarksandCopyrightedMaterials.pdf>`_"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:48
+msgid ""
+"The first instance of *FIRST* and FTC on a page should include |reg| (i.e, "
+"*FIRST*\\ |reg|)"
+msgstr ""
+"La première occurrence de *FIRST* et de FTC sur une page doit inclure |reg| "
+"(c'est-à-dire *FIRST*\\ |reg|)"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:49
+msgid "Always capitalize and italicize the name *FIRST*"
+msgstr "Écrivez toujours le nom *FIRST* en majuscules et en italique"
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:50
+msgid "Do NOT use a possessive on the *FIRST* name (e.g, *FIRST*'s)"
+msgstr ""
+"N'utilisez PAS de possessif pour le nom *FIRST* (par exemple, *FIRST*'s)."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:52
+msgid "It's gm0 not GM0 damn it; look at the logo."
+msgstr "C'est « gm0 », pas « GM0 », bon sang ! Regarde le logo."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:54
+msgid ""
+"This also applies to team names: spell them how they are officially spelled"
+msgstr ""
+"Cela vaut également pour les noms d'équipes : écrivez-les tels qu'ils sont "
+"orthographiés officiellement."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:56
+msgid ""
+"Check `FTC Events <https://ftc-events.firstinspires.org/>`_ if you do not "
+"know how to spell a team's name."
+msgstr ""
+"Consultez la rubrique « Événements FTC » <https://ftc-"
+"events.firstinspires.org/> si vous ne savez pas comment s'écrit le nom d'une"
+" équipe."
+
+#: ../../gm0/source/docs/contributing/style-guide.rst:58
+msgid ""
+"You can use \"you\" when writing, when it makes writing less awkward. "
+"However, try avoiding excessively using it."
+msgstr ""
+"Vous pouvez utiliser « vous » dans vos textes, lorsque cela rend la "
+"formulation plus naturelle. Évitez toutefois d'en abuser."
